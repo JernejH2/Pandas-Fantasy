@@ -1,0 +1,5 @@
+# Only publish the leaderboard page. Everything else stays on this PC.
+*
+!index.html
+!.gitignore
+!README.md
